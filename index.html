@@ -8,27 +8,80 @@
   </head>
   <body>
  <div class="container min-h-screen bg-[url(images/Image.png)] bg-no-repeat bg-center bg-cover px-10 pt-4 relative">
-    <nav class="flex justify-between">
+  <!-- Nav bar -->
+<nav class="flex justify-between items-center">
         <img src="images/logo.png" class="w-40 cursor-pointer">
-       <ul class="flex gap-10 text-white mt-3">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Feature</a></li>
-        <li><a href="#">Contact</a></li>
-       </ul>
-       <img src="images/cart.png" alt="" class="size-8 bg-cover">
-    </nav>
-    <div class="text-white mt-48 max-w-xl">
-        <h1 class="text-6xl font-bold leading-normal">Groceries <br> Delivery in <span class="font-light">15 minute</span> </h1>
-        <p class="text-white">Grocify offer a wide range of products, including fresh products, meats, dairy, baked goods and non-perishable items.</p>
 
-        <div class="mt-10">
-          <a href="#" class="py-3 px-8 mr-4 rounded-3xl text-black bg-yellow-500  font-medium hover:bg-transparent hover:border-yellow-300 hover:text-white hover:border border border-transparent ">Order now</a>
-          <a href="#" class="text-lg">Download App <span><i class="fa-brands fa-google-play"></i></span></a>
+        <ul class="hidden md:flex gap-10 text-white">
+          <li><a href="#home_feature">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Feature</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+
+        <img src="images/cart.png" class="w-8">
+      </nav>
+
+    <!-- hero section -->
+<div class="text-white mt-40 max-w-xl">
+        <h1 class="text-5xl md:text-6xl font-bold leading-tight">
+          Groceries <br>
+          Delivery in <span class="text-yellow-400">15 minutes</span>
+        </h1>
+
+        <p class="mt-4 text-gray-200">
+          Grocify offers a wide range of products, including fresh produce,
+          meats, dairy, baked goods, and non-perishable items.
+        </p>
+
+        <div class="mt-8">
+          <a href="#" class="py-3 px-8 mr-4 rounded-3xl text-black bg-yellow-400 font-medium hover:bg-transparent hover:border hover:border-yellow-400 hover:text-white transition">
+            Order now
+          </a>
+
+          <a href="#" class="text-lg">
+            Download App <i class="fa-brands fa-google-play ml-1"></i>
+          </a>
         </div>
+      </div>
+
+      <!-- HERO IMAGE -->
+      <img src="images/grocery-image.png"
+           class="w-full xl:w-1/2 xl:absolute right-10 bottom-0 mt-10 xl:mt-0">
 
     </div>
-      <img src="images/grocery-image.png" class=" w-full xl:w-1/2 xl:absolute right-20 bottom-0">
+  </div>
+
+<!-- Home/Feature section -->
+ <section class="bg-gray-100 py-20 px-4" id="home_feature">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold">Why choose
+        <span class="text-yellow-600">Grocify</span>
+        ?
+      </h2>
+      <p class="text-2xl mb-12 mx-auto">We deliver fresh Groceries to your doorstep in just 15 minutes.Quality product,fast service,and affordable price.</p>
+    </div>
+    <!-- Features cards -->
+     <div class="grid grid-cols-3 gap-8 ">
+       <div class="bg-white p-8 rounded-xl shadow">
+         <div class="text-4xl mb-4 text-center">🚀</div>
+        <h1 class="text-xl font-semibold mb-2 text-center"> <span class="text-xl text-yellow-600">Fast</span> Delivery</h1>
+        <p class="text-gray-600 text-center text-xl">Get your Groceries delivered within 15 minutes</p>
+       </div>
+
+       <div class="bg-white p-8 rounded-xl shadow text-center">
+         <div class="text-4xl mb-4">🥦</div>
+        <h1 class="text-xl font-semibold mb-2"> <span class="text-xl text-yellow-600">Fresh</span>Product</h1>
+        <p class="text-gray-600 text-xl">We provide farm-fresh and organic products daily</p>
+       </div>
+
+       <div class="bg-white p-8 rounded-xl shadow text-center">
+         <div class="text-4xl mb-4">💳</div>
+        <h1 class="text-xl font-semibold mb-2"> <span class="text-xl text-yellow-600">Easy</span>Payment</h1>
+        <p class="text-gray-600 text-xl">Secure and simple online payment option</p>
+       </div>
+     </div>
+ </section>
  </div>
   </body>
 </html>
