@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
   </head>
   <body class="scroll-smooth">
 <div class="min-h-screen bg-[url(images/Image.png)] bg-no-repeat bg-center bg-cover px-10 pt-4 relative">
@@ -83,7 +84,7 @@
      </div>
  </section>
  <!-- About us  -->
- <section class="bg-gray-100 py-20 px-6 scroll-mt-24" id="about">
+ <section class="bg-gray-100 py-10 px-6 scroll-mt-24" id="about">
   <div class="container mx-auto flex flex-col md:flex-row items-center gap-10">
     <!-- text -->
      <div class="md:w-1/2">
@@ -101,7 +102,53 @@
   </div>
   </div>
  </section>
+ <!-- contact section -->
+  <section class=" py-20" id="contact">
 
+    <div class="max-w-7xl mx-auto px-6 ">
+      <div class="flex flex-col md:flex-row gap-10">
+         <!-- left side -->
+          <div class="md:w-1/2 border border-blue-700 p-5 rounded-lg">
+      <p class="text-2xl font-bold mb-6">Get in touch</p>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="your Name" class="w-full border rounded-lg mb-4 p-3">
+
+      <label for="Email">Email:</label>
+      <input type="text" id="Email" name="Email" placeholder="your Email" class="w-full border p-3 rounded-lg mb-4">
+      <textarea name="" id="" placeholder="Your massage" class="w-full border p-4 rounded-lg h-30"></textarea>
+      <input type="submit" class="w-1/2 rounded-lg  py-2 text-xl bg-yellow-600 hover:bg-yellow-400" value="Send Message" name="send Message"> 
+          </div>
+
+          <!-- right side -->
+           <div class="md:w-1/2 space-y-6 relative pb-40">
+             <p class="text-3xl font-bold">Contact Us</p>
+             <p class="text-gray-500"> Have question or need suppot ? Contact us again</p>
+             <div class="flex gap-4 items-center">
+              <div class="w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center">
+ <i class="fa-solid fa-phone text-xl bg-yellow-400 rounded"></i>
+              </div>
+                 
+                  <p>+91 5789654128</p>
+             </div>
+            <div class="flex gap-4">
+                            <div class="w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center"><i class="fa-solid fa-inbox text-xl "></i></div>
+             
+             <p>support@grocify.com</p>
+            </div>
+             <div class="flex gap-4">
+               <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center"><i class="fa-solid fa-location-crosshairs text-xl"></i></div>
+                  
+                  <div>
+                    <p>123 kol St.</p>
+                    <p>Freshvile Tx 12345</p>
+                  </div>
+             </div>
+             <img src="images/footer.jpeg" alt="" class="w-90 mt-10 md:absolute md:right-0 md:bottom-0 opacity-90">
+           </div>
+      </div>
+
+    </div>
+  </section>
 
   </body>
 </html>
